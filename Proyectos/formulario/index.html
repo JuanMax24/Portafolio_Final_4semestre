@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario Médico</title>
+    <link rel="stylesheet" href="./estilos/formulario.css">
+</head>
+<body style="background-image:url(./imagenes/test2M.webp) ;">
+    <div class="cuerpo_formulario">
+        <div class="titulo_formulario">
+            <h1>Formulario Médico</h1>
+            <img src="./imagenes/image-removebg-preview.png" alt="hospital">
+        </div>
+
+        <p class="introducción">A continuación, encontrarás el formulario médico del Hospital Sanar y Cuidar,
+           diseñado para recopilar la información necesaria y brindarte la mejor atención
+            posible. Todos los datos personales y médicos proporcionados serán tratados 
+            de manera confidencial, en cumplimiento con la Ley  1581 del 2012. Esto 
+            garantiza que tu información será utilizada únicamente para los fines 
+            relacionados con tu atención médica y que podrás ejercer en cualquier 
+            momento tu derecho a conocer, actualizar o rectificar estos datos, 
+            según las normativas vigentes.
+        </p>
+        <!-- Sección de Información Personal -->
+        <div class="seccion">
+            <div class="seccion_titulos">Información Personal</div>
+            <label for="nombre_completo">Nombre Completo:</label>
+            <input type="text" id="nombre_completo" name="nombre_completo">
+
+            <label for="fecha_nacimiento">Fecha de Nacimiento:</label>
+            <input type="date" id="fecha_nacimiento" name="fecha_nacimiento">
+
+            <label>Género:</label>
+            <input type="radio" id="masculino" name="género" value="masculino">
+            <label for="masculino" style="display: inline;">Masculino</label>
+            <input type="radio" id="femenino" name="género" value="femenino">
+            <label for="femenino" style="display: inline;">Femenino</label>
+            
+            <div class="otro_genero">
+                <input type="radio" id="otro" name="género" value="otro">
+                <label for="otro" style="display: inline;">Otro</label>
+            </div>
+            <div class="otro_genero">
+                <input type="text" id="otro_text" name="otro_género" placeholder="Especifique otro género">
+            </div>
+
+            <label for="EPS">Digite su EPS:</label>
+            <input type="text" id="Nombre_eps" name="Nombre_eps">
+
+            <label for="tipo_documento">Seleccione su tipo de ID:</label>
+            <select id="tipo_documento" name="tipo_documento" required>
+                <option value="">Seleccione</option>
+                <option value="RC">Registro civil</option>
+                <option value="TI">Tarjeta de identidad</option>
+                <option value="CC">Cédula de ciudadanía</option>
+                <option value="TE">Tarjeta de extranjería</option>
+            </select>
+            
+            <label for="num_id">Digite su numero de identificación:</label>
+            <input type="number" id="num_id" name="num_id">
+
+            <label for="identificación">Cargue su identificación en PDF:</label>
+            <input type="file" name="identificación" accept="pdf" multiple> 
+
+
+            <label for="estado_civil">Seleccione su estado civil:</label>
+            <select id="estado_civil" name="estado_civil" required>
+                <option value="">Seleccione</option>
+                <option value="soltero/a">Soltero/a</option>
+                <option value="casado/a">Casado/a</option>
+                <option value="union_libre">Unión libre</option>
+                <option value="viudo/a">Viudo/a</option>
+                <option value="divorciado/a">Divorciado/a</option>
+            </select>
+
+
+            <label for="dirección">Dirección:</label>
+            <input type="text" id="dirección" name="dirección">
+
+            <label for="codigo_postal">Código Postal:</label>
+            <input type="number" id="codigo_postal" name="codigo_postal">
+
+            <label for="telefono">Número de Teléfono:</label>
+            <input type="text" id="telefono" name="telefono">
+
+            <label for="email">Correo Electrónico:</label>
+            <input type="email" id="email" name="email">
+
+        </div>
+
+         <!-- Sección de motivos de consulta -->
+         <div class="seccion">
+            <div class="seccion_titulos">Motivos de consulta</div>
+            <textarea id="motivo_consulta" name="motivo_consulta" rows="4"></textarea>
+        </div>
+
+
+        <!-- Sección de Condiciones Médicas -->
+        <div class="seccion">
+            <div class="seccion_titulos">Antecedentes medicos</div>
+            <label>Por favor, marque las condiciones que le apliquen:</label>
+            <input type="checkbox" id="hipertensión" name="condición" value="hipertensión">
+            <label for="hipertensión" style="display: inline;">Hipertensión</label><br>
+            
+            <input type="checkbox" id="diabetes" name="condición" value="diabetes">
+            <label for="diabetes" style="display: inline;">Diabetes</label><br>
+            
+            <input type="checkbox" id="enfermedad_cardiaca" name="condición" value="enfermedad_cardiaca">
+            <label for="enfermedad_cardiaca" style="display: inline;">Enfermedad Cardíaca</label><br>
+            
+            <input type="checkbox" id="enfermedad_renal" name="condición" value="enfermedad_renal">
+            <label for="enfermedad_renal" style="display: inline;">Enfermedad Renal</label><br>
+            
+            <input type="checkbox" id="Enfermedad_respiratoria" name="condición" value="Enfermedad_respiratoria">
+            <label for="Enfermedad_respiratoria" style="display: inline;">Enfermedad Respiratoria</label><br>
+
+            <input type="checkbox" id="otro" name="condición" value="otro">
+            <label for="otro" style="display: inline;">Otra (especifique a continuación)</label>
+            
+            <!-- Campo de texto para las otras condiciones, este estará siempre visible -->
+            <input type="text" id="otro_text" name="otro_text" placeholder="Especifique otras condiciones" style="margin-top: 10px;">
+
+            <label>¿Está al dia con las vacunas?:</label>
+            <input type="radio" id="vacunado" name="vacunas" value="si">
+            <label for="vacunado" style="display: inline;">Si</label>
+
+            <div class="No_vacunado">
+                <input type="radio" id="No_vacunado" name="vacunas" value="no">
+                <label for="No_vacunado" style="display: inline;">No</label>
+            </div>
+            <div class="No_vacunado">
+                <input type="text" id="No_vacunado" name="especificar_cuantas" placeholder="Especifique cuales faltan">
+            </div>
+
+        </div>
+
+        <!-- Sección de Uso Regular de Medicación -->
+        <div class="seccion">
+            <div class="seccion_titulos">Uso Regular de Medicación</div>
+            <input type="radio" id="si_medicación" name="medicación" value="yes">
+            <label for="si_medicación" style="display: inline;">Si (Por favor, especifique nombres de medicación)</label><br>
+
+            <!-- Campo de texto para las medicaciones, este estará siempre visible -->
+            <input type="text" id="nombres_medicación" name="nombres_medicación" placeholder="Especifique nombres de medicación (si corresponde)" style="margin-top: 10px;">
+            
+            <input type="radio" id="Ninguna_medicación" name="medicación" value="Ninguna">
+            <label for="Ninguna_medicación" style="display: inline;">Ninguna</label><br>
+        </div>
+
+
+        <!-- Sección de Notas Adicionales -->
+        <div class="seccion">
+            <div class="seccion_titulos">Notas Adicionales</div>
+            <textarea id="notas_adicionales" name="notas_adicionales" rows="4"></textarea>
+        </div>
+
+        <!-- Botón de Enviar -->
+        <button type="enviar" class="enviar-botón">Enviar</button>
+    </div>
+</body>
+</html>

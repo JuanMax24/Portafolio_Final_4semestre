@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hoja de Vida</title>
+    <link rel="stylesheet" href="./estilos.css">
+</head>
+<body>
+
+    <h1>Hoja de Vida</h1>
+
+    <!-- Información Personal -->
+    <div class="info-personal">
+        <img src="./Imagen.jpg" alt="Fotografía Personal">
+        <h2>Información Personal</h2>
+        <p><strong>Nombre completo:</strong> Juan David Méndez Vásquez</p>
+        <p><strong>Correo electrónico:</strong> u20231212985@usco.edu.co</p>
+        <p><strong>Número telefónico:</strong> 3112667629</p>
+        <p><strong>Fecha de nacimiento:</strong> 6 de diciembre del 2004</p>
+        <p><strong>Dirección:</strong> Neiva-Huila</p>
+    </div>
+
+    <!-- Educación -->
+    <h2>Educación</h2>
+    <table>
+        <tr>
+            <th>Título</th>
+            <th>Institución</th>
+            <th>Año de Graduación</th>
+        </tr>
+        <tr>
+            <td>Tecnología de Software</td>
+            <td>Universidad Surcolombiana</td>
+            <td>2025</td>
+        </tr>
+        <tr>
+            <td>Ingeniería de software</td>
+            <td>Universidad Surcolombiana</td>
+            <td>2028</td>
+        </tr>
+    </table>
+
+    <!-- Experiencia Laboral -->
+    <h2>Experiencia Laboral</h2>
+    <table>
+        <tr>
+            <th>Puesto</th>
+            <th>Compañía</th>
+            <th>Duración</th>
+        </tr>
+        <tr>
+            <td>Desarrollador Web</td>
+            <td>Proyectos Usco cuarto semestre 2024-2</td>
+            <td>Cuatro Meses</td>
+        </tr>
+        <tr>
+            <td>Desarrollador de software</td>
+            <td>Trabajos Pregrado Carrera Tecnología de Software</td>
+            <td>2023 - 2024</td>
+        </tr>
+    </table>
+
+    <!-- Habilidades -->
+    <h2>Habilidades</h2>
+    <ul>
+        <li>Lenguajes de programación: Psint, Java, C++, HTML, CSS, JavaScript (Nivel: Básico)</li>
+        <li>Manejo de bases de datos: MySQL (Nivel: Básico)</li>
+        <li>Control de versiones: Git (Nivel: Básico)</li>
+    </ul>
+
+    <!-- Idiomas -->
+    <h2>Idiomas</h2>
+    <ul>
+        <li>Español: Nativo</li>
+        <li>Inglés: Intermedio</li>
+        <li>Italiano: Básico</li>
+    </ul>
+
+    <!-- Referencias -->
+    <h2>Referencias</h2>
+    <table>
+        <tr>
+            <th>Nombre</th>
+            <th>Posición</th>
+            <th>Contacto</th>
+        </tr>
+        <tr>
+            <td>Juan Pinto</td>
+            <td>Compañero de trabajo</td>
+            <td>juanpin@usco.edu.co</td>
+        </tr>
+        <tr>
+            <td>Leonardo Delgado</td>
+            <td>Compañero de trabajo</td>
+            <td>leodel@usco.edu.co</td>
+        </tr>
+    </table>
+
+    <!-- Contáctame -->
+    <h2>Contáctame</h2>
+    <form action="#" method="post">
+        <label for="nombre_contacto">Nombre:</label>
+        <input type="text" id="nombre_contacto" name="nombre_contacto" placeholder="Tu nombre">
+
+        <label for="email_contacto">Correo Electrónico:</label>
+        <input type="email" id="email_contacto" name="email_contacto" placeholder="Tu correo electrónico">
+
+        <label for="asunto">Asunto:</label>
+        <input type="text" id="asunto" name="asunto" placeholder="Motivo del contacto">
+
+        <label for="mensaje">Mensaje:</label>
+        <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu mensaje"></textarea>
+
+        <input type="submit" value="Enviar Mensaje">
+    </form>
+
+</body>
+</html>

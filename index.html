@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio</title>
+    <link rel="stylesheet" href="estilos_index\styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!--Testeo git, escribe aquí bro: elena nito -->
+    <!-- Menú Superior Principal -->
+    <div class="menu_principal">
+        <nav>
+            <h2>Nuestro Portafolio</h2>
+            <ul>
+                <li><a href="#inicio">INICIO</a></li>
+                <li><a href="#Nuestros_proyectos">PROYECTOS</a></li>
+                <li><a href="#contactanos">CONTACTANOS</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <!-- Contenido Principal -->
+    <section id="inicio">
+        <div class="bienvenidos">
+            <h1>Bienvenidos nuestro portafolio</h1>
+        </div>
+
+        <div class="presentación">
+            <p>Somos Juan Sebastian Pinto Polania y Juan David Mendez Vazquez, estudiantes dedicados al desarrollo de software. 
+                En este portafolio presentamos proyectos que reflejan nuestra creatividad, trabajo en equipo y pasión por la tecnología. 
+                ¡Esperamos que lo disfruten!
+            </p>
+        </div>
+
+<div class="equipo">
+    <!-- Persona 1 -->
+    <div class="miembro">
+        <div class="info">
+            <div class="foto" style="background-image: url('./img_index/WhatsApp Image 2024-09-23 at 8.06.17 AM.jpeg');"></div>
+            <div class="descripcion">
+                <h3>Juan Sebastian Pinto Polania</h3>
+                <p>Soy Juan Sebastian Pinto Polania, estudiante apasionado por la programación y el diseño web. 
+                    Disfruto crear soluciones dinámicas y atractivas para la web.
+                </p>
+            </div>
+        </div>
+        <div class="botones">
+            <button onclick="window.open('./Proyectos/hojas_vida/Juan_P/hoja_vida.html', '_blank')">Mi hoja de vida</button>
+            <button onclick="window.location.href='#Nuestros_proyectos'">Proyectos</button>
+        </div>
+    </div>
+
+    <!-- Persona 2 -->
+    <div class="miembro">
+        <div class="info">
+            <div class="foto" style="background-image: url('./img_index/Imagen.jpg');"></div>
+            <div class="descripcion">
+                <h3>Juan David Mendez Vazquez</h3>
+                <p>Soy estudiante desarrollador de software, apasionado por aprender y crear experiencias digitales impactantes.</p>
+            </div>
+        </div>
+        <div class="botones">
+            <button onclick="window.open('./Proyectos/hojas_vida/Juan_M/Hojadevida.html', '_blank')">Mi hoja de vida</button>
+            <button onclick="window.location.href='#Nuestros_proyectos'">Proyectos</button>
+        </div>
+    </div>
+</div>
+<!-- Sección de Proyectos -->
+<section id="Nuestros_proyectos">
+<section class="proyectos">
+    <h1>NUESTROS PROYECTOS</h1>
+    <div class="contenedor-tarjetas">
+      <!-- Tarjeta 1 -->
+      <div class="tarjeta"> 
+        <img src="img_index\logo_cocacola.jpg" alt="Logo Coca-Cola">
+        <p>A continuación les mostraremos nuestra propuesta de rediseño de página web de Coca-Cola</p>
+        <button onclick="window.open('Proyectos/pagina_corregida/index.html', '_blank')">ver</button>
+      </div>
+      <!-- Tarjeta 2 -->
+      <div class="tarjeta">
+        <img src="img_index\logo_medico.jpg" alt="Formulario médico">
+        <p>A continuación les mostraremos nuestra propuesta de formulario médico</p>
+        <button onclick="window.open('Proyectos/formulario/index.html', '_blank')">ver</button>
+        
+      </div>
+      <!-- Tarjeta 3 -->
+      <div class="tarjeta">
+        <img src="img_index\logo_pan.jpg" alt="Panadería Latin Express">
+        <p>A continuación les mostraremos nuestra página para la panadería Latin Express</p>
+        <button onclick="window.open('Proyectos/PanaderiaProyecto/html/index.html', '_blank')">ver</button>
+      </div>
+    </div>
+  </section>
+</section>
+
+  <!-- Sección de Contacto -->
+  <section id="contactanos">
+  <section class="contacto">
+    <h1>CONTACTANOS</h1>
+    <div class="formulario-container">
+      <p>Rellena este formulario y nos contactaremos contigo!</p>
+      <form>
+        <label for="nombre">Nombre completo</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre">
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="Escribe tu email">
+
+        <label for="servicio">¿Qué tipo de servicio quiere cotizar?</label>
+        <select id="servicio" name="servicio">
+          <option value="" disabled selected>Selecciona un servicio</option>
+          <option value="web">Diseño Web</option>
+          <option value="marketing">Marketing Digital</option>
+          <option value="consultoria">Consultoría</option>
+        </select>
+
+        <label for="proyecto">Coméntanos un poco más de tu proyecto</label>
+        <textarea id="proyecto" name="proyecto" placeholder="Describe tu proyecto"></textarea>
+
+        <button type="submit">ENVIAR</button>
+      </form>
+    </div>
+  </section>
+</section>
+</body>
+</html>

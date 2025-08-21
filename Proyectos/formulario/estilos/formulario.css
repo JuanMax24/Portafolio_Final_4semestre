@@ -1,0 +1,125 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f0f0f0;
+}
+
+.cuerpo_formulario {
+    width: 60%;
+    margin: 0 auto;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+
+.titulo_formulario {
+    display: flex; /* Flexbox para alinear horizontalmente */
+    align-items: center; /* Centra verticalmente */
+    background-color: #003b57; 
+    padding: 10px; 
+    justify-content: space-between;
+    border-radius: 5px; 
+    margin-bottom: 5%;
+}
+
+.titulo_formulario h1 {
+    color: white;
+    margin: 0; 
+    text-align: left;
+}
+
+.introducción{
+    margin-bottom: 5%;
+}
+
+.titulo_formulario img {
+    width: 100px; 
+    height: auto; 
+}
+
+.seccion {
+    margin-bottom: 20px;
+}
+
+.seccion_titulos {
+    background-color: #003b57;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+label {
+    display: block;
+    margin: 10px 0 5px;
+    
+}
+
+.otro_genero, .No_vacunado{
+    display: inline-block; 
+    margin-right: 10px;
+    
+}
+
+select {
+    background-color: #396074;
+    color: white;
+    padding: 10px 20px;
+    border: 1;
+    border-radius: 5px;
+    margin: 0;
+    font-size: 16px;
+}
+
+input[type="file"]{
+    background-color: #396074;
+    color: white;
+    padding: 10px 20px;
+    border: 1;
+    border-radius: 5px;
+    margin: 0;
+    font-size: 16px;
+}
+
+input[type="text"],input[type="email"], input[type="date"],input[type="number"] {
+    width: calc(100% - 20px); /*Esto es para el tamaño de las areas, el largo pues*/
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+input[type="radio"], 
+input[type="checkbox"] {
+    margin-right: 10px;
+}
+
+textarea {
+    width: calc(100% - 20px);
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.enviar-botón {
+    background-color: #003b57;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    display: block;
+    margin: 0 auto;
+    font-size: 16px;
+}
+
+#otro_text {
+    width: calc(100% - 20px);
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-top: 10px;
+}
